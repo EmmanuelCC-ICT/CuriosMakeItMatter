@@ -6,6 +6,68 @@ MiniLM and its browser runtime are credited in charlotte-minilm/NOTICE.md.
 
 ---
 
+Classroom vocabulary list
+
+The published English lists were selected, normalized and combined with the
+Studio's own vocabulary. The resulting vocabulary is bundled locally.
+
+Profanity List (English), David Sojevic, MIT License.
+Source: https://github.com/dsojevic/profanity-list/blob/main/en.json
+
+List of Dirty, Naughty, Obscene, and Otherwise Bad Words (English).
+© 2012–2020 Shutterstock, Inc. and contributors, CC BY 4.0.
+Source: https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words/blob/master/en
+License: https://creativecommons.org/licenses/by/4.0/
+
+MIT License
+
+Copyright (c) 2021 David Sojevic
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+The Obscenity List (English), selected entries, Surge AI, MIT License.
+Source: https://github.com/mod-tc/profanity/blob/main/profanity_en.csv
+
+MIT License
+
+Copyright (c) 2021 Surge AI
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
 GSAP 3.15.1
 Standard 'no charge' license: https://gsap.com/standard-license.
 
@@ -288,3 +350,141 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
+
+---
+
+Investor guidance sources
+
+These tools gave the Make It Matter investors ideas to share with you. Open a
+link to see how the original tool works or find more ways to try it.
+
+Stanford d.school
+-----------------
+
+These cards show ways to ask questions, compare ideas and try out a model.
+
+How to notice details (PDF)
+https://dschool.sfo3.digitaloceanspaces.com/documents/dschool_bootleg_deck_2018_final_sm2-6.pdf#page=15
+
+What? How? Why? from Design Thinking Bootleg. We used it to help you describe
+what happened and spot where you’re making a guess.
+
+How to ask about a real event (PDF)
+https://dschool.sfo3.digitaloceanspaces.com/documents/dschool_bootleg_deck_2018_final_sm2-6.pdf#page=19
+
+Interview for Empathy from Design Thinking Bootleg. We used it to write
+prompts for asking people about something that really happened.
+
+How to open up a question (PDF)
+https://dschool.sfo3.digitaloceanspaces.com/documents/dschool_bootleg_deck_2018_final_sm2-6.pdf#page=37
+
+How Might We Questions from Design Thinking Bootleg. We used it to turn a
+problem into a question that has room for several answers.
+
+How to watch someone try an idea (PDF)
+https://dschool.sfo3.digitaloceanspaces.com/documents/dschool_bootleg_deck_2018_final_sm2-6.pdf#page=55
+
+Testing with Users from Design Thinking Bootleg. We used it to show what you
+can learn by giving someone a task and watching them try it.
+
+How to compare one change (PDF)
+https://dschool.sfo3.digitaloceanspaces.com/documents/dschool_bootleg_deck_2018_final_sm2-6.pdf#page=59
+
+Identify a Variable from Design Thinking Bootleg. We used it to show how
+changing one thing at a time can make a comparison fairer.
+
+How to act out an idea (PDF)
+https://dschool.sfo3.digitaloceanspaces.com/documents/dschool_bootleg_deck_2018_final_sm2-6.pdf#page=51
+
+Improvise to Life from Design Thinking Bootleg. We used it to plan a short
+role play for trying out an idea before you make it.
+
+Design Thinking Bootleg (2018) was written and produced by Scott Doorley,
+Sarah Holcomb, Perry Klebahn, Kathryn Segovia and Jeremy Utley. The deck uses
+CC BY-NC-SA 4.0.
+https://dschool.stanford.edu/tools/design-thinking-bootleg
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Nesta
+-----
+
+These worksheets offer ways to look at a problem, learn from people and plan a
+small trial.
+
+How to narrow down a problem
+https://diy-toolkit.org/tools/problem-definition/
+
+Problem Definition from the DIY Toolkit. We used it to help you pick one part
+of a problem and explain why it matters.
+
+How to explore possible causes
+https://diy-toolkit.org/tools/causes-diagram/
+
+Causes Diagram from the DIY Toolkit. We used it to help you look for more than
+one reason a problem could happen.
+
+How to find a shared goal
+https://diy-toolkit.org/tools/value-mapping/
+
+Value Mapping from the DIY Toolkit. We used it to help you find something
+different groups both hope will happen.
+
+How to follow someone’s steps
+https://diy-toolkit.org/tools/experience-map/
+
+Experience Map from the DIY Toolkit. We used it to help you follow someone’s
+steps and see where they might need help.
+
+How to plan what to check
+https://diy-toolkit.org/tools/evidence-planning/
+
+Evidence Planning from the DIY Toolkit. We used it to help you pick something
+that matters to your project and turn it into a question you can check.
+
+How to learn from a result
+https://diy-toolkit.org/tools/learning-loop/
+
+Learning Loop from the DIY Toolkit. We used it to show how a result can help
+you decide what to keep or change.
+
+How to plan a small trial
+https://diy-toolkit.org/tools/prototype-testing-plan/
+
+Prototype Testing Plan from the DIY Toolkit. We used it to help you plan a
+small trial and decide what you want to learn.
+
+How to plan who does what
+https://diy-toolkit.org/tools/blueprint/
+
+Blueprint from the DIY Toolkit. We used it to help you work out who does each
+job and what they need to do it.
+
+DIY Toolkit was developed by Nesta with STBY and Quicksand, with support from
+the Rockefeller Foundation. The linked tools credit the methods that inspired
+them. The toolkit uses CC BY-NC-SA 4.0.
+https://www.nesta.org.uk/toolkit/diy-toolkit/
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Design Council
+--------------
+
+The Double Diamond shows how designers explore a problem, look at different
+ideas and test what might work.
+
+How to move from a problem to an idea
+https://www.designcouncil.org.uk/resources/the-double-diamond/
+
+The Double Diamond from Design Council. We used its four steps to write
+prompts about finding out what people need, coming up with different ideas and
+trying them out.
+
+Design Council credits its Double Diamond model under CC BY 4.0.
+https://creativecommons.org/licenses/by/4.0/
+
+About the guidance
+------------------
+
+Make It Matter turned ideas from these resources into short prompts for Year
+8. The adapted guidance text is shared under Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
